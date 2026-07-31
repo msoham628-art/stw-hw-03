@@ -4,10 +4,14 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import { capitalize,isEven,celciustoFahrenheit,formatPrice } from './utils.js'
+import calculateCart, { addItem,removeItem } from './cart.js'
 
 function App() {
   const [count, setCount] = useState(0)
   console.log(capitalize("hello"));
+  console.log(additem("milk"));
+  console.log(removeitem("medicine"));
+  console.log(calculateCart());
 
   return (
     <>
@@ -21,8 +25,11 @@ function App() {
           <h1>Get started</h1>
           <h2>Capitalize {capitalize("hello")}</h2>
           <h3>Even Number{isEven(4)}</h3>
-          <h2>Temperature in Fahrenheit{celciustoFahrenheit(0)}</h2>
-          <h2>Format Price {formatPrice(144900)}</h2>
+          <h4>Temperature in Fahrenheit{celciustoFahrenheit(0)}</h4>
+          <h5>Format Price {formatPrice(144900)}</h5>
+          <h6>Adding Item {additem("milk")}</h6>
+          <h7>Removing Item {removeitem("medicines")}</h7>
+
 
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
